@@ -6,6 +6,7 @@
 ## AIM
 To detect vehicle number plates in an image using OpenCV and the Haar Cascade Classifier, and mark the detected plates with a green rectangular outline.
 
+
 ## REQUIREMENTS
 - Python
 - Jupyter Notebook / Anaconda
